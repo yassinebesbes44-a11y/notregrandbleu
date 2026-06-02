@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message Bac</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="scene" id="scene">
+
+    <!-- ENVELOPPE -->
+    <div class="envelope-wrap" id="envWrap" onclick="openEnvelope()">
+      <div class="env-body">
+        <div class="env-flap-back"></div>
+        <div class="env-bottom-left"></div>
+        <div class="env-bottom-right"></div>
+        <div class="env-seal">✦</div>
+        <div class="env-lines">
+          <div class="env-line"></div>
+          <div class="env-line"></div>
+          <div class="env-line"></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="click-hint" id="hint">Cliquez sur l'enveloppe pour ouvrir ✦</p>
+
+    <!-- MESSAGE -->
+    <div class="message-wrap" id="msgWrap">
+      <div class="letter-paper">
+        <p class="letter-stars">✦ ✦ ✦</p>
+        <h1 class="letter-title">À toi qui passes le baccalauréat</h1>
+        <div class="letter-body">
+          <p> L'association Notre Grand Bleu vous souhaite bonne chance et beaucoup de succès pour vos examens du baccalauréat.</p>
+
+          <p class="letter-sig">— Avec tout notre soutien</p>
+         
+        </div>
+         <p><strong class="highlight">Bonne chance. ✨</strong></p>
+      </div>
+      <button class="back-btn" onclick="closeMessage()">← Refermer l'enveloppe</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
